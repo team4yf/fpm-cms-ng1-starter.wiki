@@ -52,7 +52,7 @@
 
   - Run
 
-    Run `npm run dev` to startup the project, then open [http://localhost:9008](http://localhost:9008)
+    Run `npm run dev` to startup the project, then open [http://localhost:9007](http://localhost:9007)
 
 ##### How to write a test unit ?
 

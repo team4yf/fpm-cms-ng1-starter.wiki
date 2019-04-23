@@ -2,6 +2,23 @@
 
 ### Version: Beta
 
+2019-04-23
+
+Upgrade deps:
+  - yf-fpm-server@2.6.1
+  - fpm-plugin-rbac-mysql@1.1.0
+  - fpm-plugin-user-server@1.1.0
+
+Add deps:
+  - fpm-dbm-cli 
+
+Add a new npm script:
+  - `dbm`
+  
+    Run `npm run dbm` to generate the `meta/*.json` to `sql/*.sql`
+
+Upgrade the test unit: use async/await to run the test unit!
+
 2018-11-7
 
 Change:

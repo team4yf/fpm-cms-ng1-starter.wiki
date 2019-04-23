@@ -5,7 +5,7 @@
   - 1) [How to startup](https://github.com/team4yf/fpm-cms-ng1-starter/wiki/FAQ#how-to-startup-) ?
   - 2) How to add new page ?
   - 3) How to change mysql connect config ?
-  - 4) How to write a test unit ?
+  - 4) [How to write a test unit](https://github.com/team4yf/fpm-cms-ng1-starter/wiki/FAQ#How to write a test unit) ?
   - 5) How to create a new mysql table ?
   - 6) How to backup/restore the db ?
 
@@ -53,6 +53,35 @@
   - Run
 
     Run `npm run dev` to startup the project, then open [http://localhost:9008](http://localhost:9008)
+
+##### How to write a test unit ?
+
+  - create test script file
+  
+    touch a new file named by `*.test.js` in `test` directory; such as `function.test.js`; then type the following code :
+   
+    ```javascript
+    const fpmc = require("fpmc-jssdk");
+    const assert = require('assert');
+    const debug = require('debug')('TEST');
+    const { Func, init } = fpmc;
+    init({ appkey:'123123', masterKey:'123123', endpoint: 'http://localhost:9007/api' });
+
+    describe('FOO', function(){
+
+      it('Find A', async () =>{
+        try {
+          const rsp = await new Func('foo.bar').invoke()
+          debug(rsp);
+          assert(!!rsp.data, 'data should not empty!');
+        } catch (error) {
+          throw error;
+        }
+      })
+    })
+    ```
+
+    Run `DEBUG=TEST mocha test/function.test.js` after that.
 
 
 - 2) 如何找到程序代码的入口？

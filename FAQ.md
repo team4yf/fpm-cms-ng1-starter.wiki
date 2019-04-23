@@ -5,7 +5,7 @@
   - 1) [How to startup](https://github.com/team4yf/fpm-cms-ng1-starter/wiki/FAQ#how-to-startup-) ?
   - 2) How to add new page ?
   - 3) How to change mysql connect config ?
-  - 4) [How to write a test unit](https://github.com/team4yf/fpm-cms-ng1-starter/wiki/FAQ#How to write a test unit) ?
+  - 4) [How to write a test unit](https://github.com/team4yf/fpm-cms-ng1-starter/wiki/FAQ#How-to-write-a-test-unit-) ?
   - 5) How to create a new mysql table ?
   - 6) How to backup/restore the db ?
 

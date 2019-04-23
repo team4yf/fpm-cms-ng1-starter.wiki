@@ -2,7 +2,7 @@
 
 ### 1. Table of contents
 
-  - 1) How to startup ?
+  - 1) [How to startup](https://github.com/team4yf/fpm-cms-ng1-starter/wiki/FAQ#how-to-startup-) ?
   - 2) How to add new page ?
   - 3) How to change mysql connect config ?
   - 4) How to write a test unit ?

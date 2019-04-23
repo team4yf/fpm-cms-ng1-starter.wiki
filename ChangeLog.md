@@ -19,6 +19,12 @@ Add a new npm script:
 
 Upgrade the test unit: use async/await to run the test unit!
 
+FixBugs:
+
+ - Always cant run the mock/*.sql
+    
+    See the detail:  
+[https://github.com/team4yf/fpm-cms-ng1-starter/commit/ed0b3bacfd210f0686c3cfd2d8e218547ec60824](https://github.com/team4yf/fpm-cms-ng1-starter/commit/ed0b3bacfd210f0686c3cfd2d8e218547ec60824)
 
 ***
 

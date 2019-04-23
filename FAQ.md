@@ -1,18 +1,29 @@
 ## FAQ
 
-- 1) 如何运行？
+### 1. Table of contents
 
-  - 安装对应的依赖
+  - 1) How to startup ?
+  - 2) How to add new page ?
+  - 3) How to change mysql connect config ?
+  - 4) How to write a test unit ?
+  - 5) How to create a new mysql table ?
+  - 6) How to backup/restore the db ?
 
-    运行 `$ npm i`, 安装对应的依赖，生产模式下，运行 `$ npm i --production`，可避免安装一些开发时的组件，减少安装时间。
+***
 
-  - 自动化前端库文件的拷贝
+##### How to startup ?
+  - Install package deps
 
-    运行 `$ npm run gulp`，通过 gulp 将前端依赖的类库自动拷贝到相应的目录下。
+    Run `npm i` in dev mode or `npm i --production` in production mode.
 
-  - 复制项目配置文件
+  - Build browser css/js
+  
+    Run `npm run build`, the gulp working, it will create `lib` directory inside of the `public` directory.
 
-    复制 `config.default.json` ，并重命名为 `config.json`；根据实际的需求修改一下配置。
+  - Copy the project config file
+
+    Run `cp config.default.json config.json`; modify it on your need!
+
     ```javascript
     {
       "server":{
@@ -35,14 +46,13 @@
       }
     }
     ```
+  - Run docker[optional]
+  
+    Run `npm run docker` to startup the docker container; make sure docker & docker-compose installed in your PC.
 
-  - 运行
+  - Run
 
-    运行 `$ npm run dev`， 即可运行系统。
-
-  - 进入登录页面
-
-    浏览器打开 [http://localhost:[YourPort]](http://localhost:9007)。即可进入系统
+    Run `npm run dev` to startup the project, then open [http://localhost:9008](http://localhost:9008)
 
 
 - 2) 如何找到程序代码的入口？
